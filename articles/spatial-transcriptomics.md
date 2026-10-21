@@ -225,8 +225,8 @@ gc(verbose = FALSE)
 ```
 
     ##           used  (Mb) gc trigger  (Mb)  max used  (Mb)
-    ## Ncells 4265211 227.8    7887110 421.3   7887110 421.3
-    ## Vcells 7727846  59.0  122555901 935.1 122784404 936.8
+    ## Ncells 4265588 227.9    7888074 421.3   7888074 421.3
+    ## Vcells 7728299  59.0  122556428 935.1 122784905 936.8
 
 ``` r
 
@@ -2145,7 +2145,7 @@ sessionInfo()
     ## 
     ## other attached packages:
     ## [1] ggchicklet2_0.7.0  patchwork_1.3.2    dplyr_1.2.1        ggplot2_4.0.3     
-    ## [5] Seurat_5.5.1       SeuratObject_5.4.0 sp_2.2-3           googledrive_2.1.2 
+    ## [5] Seurat_5.6.0       SeuratObject_5.4.0 sp_2.2-4           googledrive_2.1.2 
     ## [9] PhenoMapR_0.1.0   
     ## 
     ## loaded via a namespace (and not attached):
@@ -2153,24 +2153,24 @@ sessionInfo()
     ##   [4] magrittr_2.0.5         spatstat.utils_3.2-5   farver_2.1.2          
     ##   [7] rmarkdown_2.32         GlobalOptions_0.1.4    fs_2.1.0              
     ##  [10] ragg_1.5.2             vctrs_0.7.3            ROCR_1.0-12           
-    ##  [13] spatstat.explore_3.8-3 htmltools_0.5.9        curl_8.0.0            
+    ##  [13] spatstat.explore_3.8-3 htmltools_0.5.9        curl_8.1.0            
     ##  [16] sass_0.4.10            sctransform_0.4.3      parallelly_1.48.0     
     ##  [19] KernSmooth_2.23-26     bslib_0.12.0           htmlwidgets_1.6.4     
     ##  [22] desc_1.4.3             ica_1.0-3              plyr_1.8.9            
     ##  [25] plotly_4.12.1          zoo_1.9-1              cachem_1.1.0          
-    ##  [28] igraph_2.3.3           iterators_1.0.14       mime_0.13             
+    ##  [28] igraph_2.3.4           iterators_1.0.14       mime_0.13             
     ##  [31] lifecycle_1.0.5        pkgconfig_2.0.3        Matrix_1.7-5          
     ##  [34] R6_2.6.1               fastmap_1.2.0          clue_0.3-68           
-    ##  [37] fitdistrplus_1.2-6     future_1.76.0          shiny_1.14.0          
-    ##  [40] digest_0.6.39          colorspace_2.1-3       S4Vectors_0.50.3      
-    ##  [43] tensor_1.5.1           RSpectra_0.16-2        irlba_2.3.7           
-    ##  [46] textshaping_1.0.5      labeling_0.4.3         progressr_1.0.0       
+    ##  [37] fitdistrplus_1.2-6     future_1.80.0          shiny_1.14.0          
+    ##  [40] digest_0.6.39          colorspace_2.1-4       S4Vectors_0.50.3      
+    ##  [43] tensor_1.5.1           RSpectra_0.16-2        irlba_2.4.1           
+    ##  [46] textshaping_1.0.5      labeling_0.4.3         progressr_1.1.0       
     ##  [49] spatstat.sparse_3.2-0  httr_1.4.9             polyclip_1.10-7       
     ##  [52] abind_1.4-8            compiler_4.6.1         gargle_1.6.1          
     ##  [55] doParallel_1.0.17      withr_3.0.3            S7_0.2.2              
     ##  [58] fastDummies_1.7.6      hexbin_1.28.6          MASS_7.3-65           
     ##  [61] rjson_0.2.23           tools_4.6.1            lmtest_0.9-40         
-    ##  [64] otel_0.2.0             httpuv_1.6.17          future.apply_1.20.2   
+    ##  [64] otel_0.2.0             httpuv_1.6.17          future.apply_1.21.0   
     ##  [67] goftest_1.2-3          glue_1.8.1             nlme_3.1-169          
     ##  [70] promises_1.5.0         grid_4.6.1             Rtsne_0.17            
     ##  [73] cluster_2.1.8.2        reshape2_1.4.5         generics_0.1.4        
@@ -2183,14 +2183,14 @@ sessionInfo()
     ##  [94] survival_3.8-6         deldir_2.0-4           tidyselect_1.2.1      
     ##  [97] ComplexHeatmap_2.28.0  miniUI_0.1.2           pbapply_1.7-5         
     ## [100] knitr_1.52             gridExtra_2.3.1        IRanges_2.46.0        
-    ## [103] scattermore_1.2        stats4_4.6.1           xfun_0.61             
+    ## [103] scattermore_1.2        stats4_4.6.1           xfun_0.62             
     ## [106] matrixStats_1.5.0      stringi_1.8.9          yaml_2.3.12           
     ## [109] evaluate_1.0.5         codetools_0.2-20       tibble_3.3.1          
     ## [112] cli_3.6.6              uwot_0.2.5             xtable_1.8-8          
     ## [115] reticulate_1.47.0      systemfonts_1.3.2      jquerylib_0.1.4       
-    ## [118] Rcpp_1.1.2             globals_0.19.1         spatstat.random_3.5-2 
+    ## [118] Rcpp_1.1.2             globals_0.20.0         spatstat.random_3.5-2 
     ## [121] png_0.1-9              spatstat.univar_3.2-0  parallel_4.6.1        
-    ## [124] pkgdown_2.2.1          dotCall64_1.2          listenv_1.0.0         
+    ## [124] pkgdown_2.2.1          dotCall64_1.2          listenv_1.1.0         
     ## [127] viridisLite_0.4.3      scales_1.4.0           ggridges_0.5.7        
     ## [130] crayon_1.5.3           purrr_1.2.2            GetoptLong_1.1.1      
     ## [133] rlang_1.3.0            cowplot_1.2.0
